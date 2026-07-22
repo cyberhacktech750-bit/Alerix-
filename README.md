@@ -28,6 +28,6 @@ This repository contains the source code for the live portfolio website showcasi
 ## 🚀 How to Run Locally
 
 1. Clone this repository:
-   ```bash
-   git clone [https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git](https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git)
+   `
+   git clone https://github.com/cyberhacktech750-bit/Alerix-
    
